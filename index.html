@@ -229,7 +229,7 @@
                     <h2>Projects that turn ideas into working systems.</h2>
                     <p class="section-intro">A few things I've built, from a bakery marketplace to a LiDAR mapping pipeline.</p>
                 </div>
-                <span class="project-count">08 PROJECTS</span>
+                <span class="project-count">09 PROJECTS</span>
             </div>
 
             <div class="project-explorer" aria-label="Filter projects by category">
@@ -241,7 +241,7 @@
                     <button type="button" class="project-filter" data-filter="data" aria-pressed="false">Data analysis</button>
                     <button type="button" class="project-filter" data-filter="systems" aria-pressed="false">Systems &amp; perception</button>
                 </div>
-                <p class="filter-status" id="project-filter-status" aria-live="polite">Showing all 8 featured projects.</p>
+                <p class="filter-status" id="project-filter-status" aria-live="polite">Showing all 9 featured projects.</p>
             </div>
             <div class="project-grid">
                 <article class="project-card project-bakeverse" data-category="web" data-project-name="BakeVerse" data-folders="web">
@@ -368,6 +368,17 @@
                         <a class="project-link" href="https://github.com/mondalsnehankur/Python/tree/main/Campus_Learning_Management_System" target="_blank" rel="noopener noreferrer">Explore on GitHub <span>↗</span></a>
                     </div>
                 </article>
+                <article class="project-card project-lunara" data-category="web" data-project-name="Lunara Sleep" data-folders="web">
+                    <a class="project-visual has-shot" href="https://github.com/mondalsnehankur/Lunara" target="_blank" rel="noopener noreferrer" aria-label="Open the Lunara repository on GitHub"><span class="visual-label">FRONT-END WEB APP</span><img class="shot" src="img/projects/lunara.webp" width="1672" height="941" loading="lazy" alt="Lunara Sleep home page: a premium mattress store with a hero headline, an animated bedroom scene at night, and trust badges for free delivery, a 100-night trial, a 10-year warranty and EMI"><span class="visual-open">View on GitHub ↗</span></a>
+                    <div class="project-body">
+                        <span class="status-chip is-wip">In progress · homepage built</span>
+                        <div class="project-number">09 / FRONT-END WEB</div>
+                        <h3>Lunara Sleep: Premium Mattress Store</h3>
+                        <p>A premium mattress e-commerce front end, built as a project during my internship at SUPAV Solutions. The homepage has an animated bedroom scene with a day and night switch, a sleep quiz that recommends a mattress, a bestsellers section, a layer explorer, product comparison, a cart drawer with coupons and size-based pricing, a light and dark theme, and English and Hindi text. It is written in plain HTML, CSS and JavaScript with no framework or backend. Products, prices and reviews are sample data, and the other pages are placeholders for now.</p>
+                        <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span><span>Git</span></div>
+                        <a class="project-link" href="https://github.com/mondalsnehankur/Lunara" target="_blank" rel="noopener noreferrer">Explore on GitHub <span>↗</span></a>
+                    </div>
+                </article>
             </div>
 
             <div class="case-study-grid" aria-label="Project case studies">
@@ -386,6 +397,10 @@
                 <details class="case-study-card">
                     <summary><span class="case-study-number">CASE STUDY 04</span><strong>Campus Learning Management System</strong><span class="case-study-summary">Object-oriented Python</span><span class="case-study-toggle">＋</span></summary>
                     <div class="case-study-content"><p><strong>Goal</strong><br>Build a small campus system to practise object-oriented design: one codebase, three kinds of user, and data that survives between runs.</p><p><strong>How it works</strong><br><code>User</code> is an abstract base class with protected and private members. <code>Student</code>, <code>Faculty</code> and <code>Administrator</code> inherit from it and override their dashboard and role. Separate manager classes handle courses (creation, capacity, enrolment, withdrawal) and academic records (attendance percentage, assignments, submissions, grades with automatic letter grades, announcements). Passwords are stored as salted PBKDF2 hashes, and all state is saved to JSON files.</p><p><strong>Limits</strong><br>It is a learning project, not a production platform: it uses local JSON files and a terminal interface, with no database or web front end.</p><p><strong>Live demo</strong><br>The same Python runs in the browser through Pyodide. Because a web page cannot pause for <code>input()</code> like a terminal, the demo makes the input calls awaitable in memory before running. The code in the repository is unchanged, and demo data stays in the visitor's own browser.</p><div class="case-study-links"><a href="clms.html">Run the live demo ↗</a><a href="https://github.com/mondalsnehankur/Python/tree/main/Campus_Learning_Management_System" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a></div></div>
+                </details>
+                <details class="case-study-card">
+                    <summary><span class="case-study-number">CASE STUDY 05</span><strong>Lunara Sleep</strong><span class="case-study-summary">Vanilla JavaScript storefront</span><span class="case-study-toggle">＋</span></summary>
+                    <div class="case-study-content"><p><strong>Goal</strong><br>Build a premium mattress store front end during my internship at SUPAV Solutions, using only HTML, CSS and JavaScript with no framework or backend.</p><p><strong>How it works</strong><br>Pricing, cart, coupon and quiz logic live in <code>store.js</code> with no DOM code, so it is unit tested with Node's built-in test runner. A build script renders the product HTML ahead of time so products show without JavaScript, and also produces a single-file preview. Interface text has English and Hindi versions, and the colour tokens support a light and a dark theme.</p><p><strong>Limits</strong><br>Only the homepage is built; Shop, Product, Cart, Checkout and the other pages are placeholders. Product images are drawn illustrations, and products, prices, ratings and reviews are sample content. It has not yet been checked in Safari, Firefox, with screen readers or on real devices.</p><div class="case-study-links"><a href="https://github.com/mondalsnehankur/Lunara" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a></div></div>
                 </details>
             </div>
 
@@ -649,7 +664,7 @@
         <section class="metrics-section" id="project-metrics">
             <div class="section-heading-row"><div><h2>A small dashboard of my work.</h2><p class="section-intro">A quick overview of the projects and experience on this page.</p></div></div>
             <div class="portfolio-metrics">
-                <a class="portfolio-metric" href="#project"><strong data-count="8">08</strong><span>Projects</span><small>From a bakery site to an OS</small></a>
+                <a class="portfolio-metric" href="#project"><strong data-count="9">09</strong><span>Projects</span><small>From a bakery site to an OS</small></a>
                 <a class="portfolio-metric" href="#skills"><strong data-count="4">04</strong><span>Skill domains</span><small>Grouped by what I use them for</small></a>
                 <a class="portfolio-metric" href="#leadership"><strong data-count="1">01</strong><span>Featured leadership programme</span><small>FLPC at Christ University</small></a>
                 <a class="portfolio-metric" href="#github-activity"><strong id="metric-public-repos">Live</strong><span>Public repositories</span><small>Fetched from GitHub when available</small></a>
@@ -848,7 +863,7 @@
             <label class="sr-only" for="command-palette-search">Search sections and actions</label>
             <input id="command-palette-search" type="search" placeholder="Search projects, skills, contact…" autocomplete="off">
             <div class="command-palette-items" id="command-palette-items">
-                <a href="#project" data-command="projects web development bakeverse simulator marine adaptigrade lidar sahaayos sahaay os travel planner data analysis">Projects <kbd>P</kbd></a>
+                <a href="#project" data-command="projects web development bakeverse lunara mattress ecommerce simulator marine adaptigrade lidar sahaayos sahaay os travel planner data analysis">Projects <kbd>P</kbd></a>
                 <a href="#skills" data-command="skills technologies programming">Skills map <kbd>S</kbd></a>
                 <a href="#project-metrics" data-command="metrics dashboard numbers overview">Project metrics <kbd>M</kbd></a>
                 <a href="#leadership" data-command="flpc leadership event gallery photos">FLPC gallery <kbd>F</kbd></a>
@@ -1010,7 +1025,7 @@
         const commandResponses = {
             help: commandHelp,
             about: 'I am an MCA student with a Physics background, interested in software development, scientific computing, data, and AI/ML.',
-            projects: 'Featured projects: BakeVerse (full-stack marketplace), Physics Simulator (C / scientific calculations), Marine Automation (Python / data workflows, private), Adaptigrade (adaptive LiDAR 2.5D semantic mapping with PointNet, Smart India Hackathon / DRDO), Atlas (an automated data analysis platform), SahaayOS (CLI operating system for disaster situations) and a local-first travel planner. Use the Projects section to explore them.',
+            projects: 'Featured projects: BakeVerse (full-stack marketplace), Physics Simulator (C / scientific calculations), Marine Automation (Python / data workflows, private), Adaptigrade (adaptive LiDAR 2.5D semantic mapping with PointNet, Smart India Hackathon / DRDO), Atlas (an automated data analysis platform), SahaayOS (CLI operating system for disaster situations), a local-first travel planner, a Python campus learning management system and Lunara Sleep (front-end mattress store built during an internship at SUPAV Solutions). Use the Projects section to explore them.',
             skills: 'Programming: Python, C/C++, Java. Scientific/data: NumPy, Matplotlib, SciPy. Web: HTML, CSS, JavaScript, React. Tools: Git, LaTeX.',
             education: 'MCA — Christ University, Delhi NCR (in progress). M.Sc. Physics — University of Calcutta. B.Sc. (Hons.) Physics — Raja Peary Mohan College.',
             contact: 'Use the contact form at the bottom of this page, or connect through LinkedIn and GitHub.',

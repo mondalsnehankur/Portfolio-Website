@@ -17,7 +17,7 @@ html.land-on .journey-art { display: none !important; }
 .leadership-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
 .leadership-grid > .recognition-card:first-child { grid-column: 1 / -1; }
 .leadership-grid > .recognition-card:first-child h3 { font-size: 1.25rem; }
-@media (max-width: 860px) { .expercard { grid-template-columns: minmax(0, 1fr); } .expercard h3, .expercard .expmeta, .expercard ul { grid-column: 1; } .expercard .experience-topline { grid-row: auto; flex-direction: row; gap: 12px; margin-bottom: 6px; } .leadership-grid { grid-template-columns: minmax(0, 1fr); } .leadership-grid > .recognition-card:first-child { grid-column: auto; } }
+@media (max-width: 860px) { :is(html, html[data-theme]) .expercard { grid-template-columns: minmax(0, 1fr); } .expercard h3, .expercard .expmeta, .expercard ul { grid-column: 1; } .expercard .experience-topline { grid-row: auto; flex-direction: row; gap: 12px; margin-bottom: 6px; } .leadership-grid { grid-template-columns: minmax(0, 1fr); } .leadership-grid > .recognition-card:first-child { grid-column: auto; } }
 
 /* ---------- B7: effects are not all the same ---------- */
 .pulse { animation: none !important; }

@@ -1,0 +1,8 @@
+When Portfolio Studio goes live, change these in index.html (search for each text):
+1. "09 PROJECTS"  ->  "10 PROJECTS"
+2. "Showing all 9 featured projects."  ->  "Showing all 10 featured projects."
+3. <strong data-count="9">09</strong>  ->  <strong data-count="10">10</strong>
+4. In the Ctrl+K palette entry that starts data-command="projects web development bakeverse lunara ...", add: portfolio studio builder
+5. In the terminal text that ends "...Lunara Sleep (front-end mattress store built during an internship at SUPAV Solutions).", add Portfolio Studio (portfolio builder).
+6. Put the image at img/projects/portfolio-studio.webp
+Or just send me the two links and I will do all of this and re-test.
